@@ -1,5 +1,5 @@
 # Start from a small official Python image.
-FROM python:99.99-slim
+FROM python:3.12-slim
 
 # Prevent Python from creating buffered output in the container.
 ENV PYTHONUNBUFFERED=1
